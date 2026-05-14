@@ -1,0 +1,12 @@
+{
+  "name": "node-initial",
+  "version": "0.0.1",
+  "description": "Learning nodejs",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
